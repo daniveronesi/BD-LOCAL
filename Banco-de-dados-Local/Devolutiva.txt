@@ -1,0 +1,15 @@
+DEVOLUTIVA — Projeto Banco de Dados Local
+
+Aluno: Daniele Veronesi
+Projeto: Aplicação WinForms com banco local (.mdf)
+
+Entregáveis:
+- Projeto completo (.cs, .csproj)
+- Script para criar o banco (create_db.bat)
+- README com instruções
+- Pasta Data (onde o .mdf será gerado)
+
+Instruções rápidas:
+1. Execute create_db.bat para gerar o arquivo .mdf e a tabela Produtos.
+2. Abra o projeto no Visual Studio e rode a aplicação.
+3. Teste Insert/Update/Delete e valide a persistência.
